@@ -1,0 +1,92 @@
+@use 'helpers' as *;
+
+.container{
+    padding: rem(40) rem(47);
+}
+
+.icon{
+    width: rem(24);
+    height: auto;
+
+    &-medium{
+        width: rem(47);
+        height: auto;
+    }
+
+    &-big{
+        width: rem(316);
+        height: auto;
+    }
+}
+
+.block{
+    border-radius: rem(20);
+    padding: rem(15) rem(20);
+    background: var(--color-base);
+
+    &-small{
+        border: rem(1) solid rgba(0, 0, 0, 0.1);
+        border-radius: rem(12);
+        padding: rem(0) rem(15);
+        background: var(--color-base);
+        box-shadow: var(--shadow);
+    }
+}
+
+
+
+.visually-hidden{
+    @include visually-hidden;
+}
+
+.hidden-mobile{
+    @include mobile{
+        display: none !important;
+    }
+}
+
+.visible-mobile{
+    @include mobile-above{
+        display: none !important;
+    }
+}
+
+.full-vw-line{
+    position: relative;
+
+    &::before,
+    &::after{
+        position: absolute;
+        width: calc((100vw - var(--container-width)) / 2);
+        height: rem(1);
+        background-color: var(--color-dark-15);
+    }
+
+    &--top{
+        &::before{
+            content: '';
+            bottom: 100%;
+        }
+    }
+
+    &--bottom{
+        &::after{
+            content: '';
+            top: 100%;
+        }
+    }
+
+    &--right{
+        &::before,
+        &::after{
+            left: 100%;
+        }
+    }
+
+    &--left{
+        &::before,
+        &::after{
+            right: 100%;
+        }
+    }
+}

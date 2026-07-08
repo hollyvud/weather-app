@@ -1,0 +1,18 @@
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+@use './blocks/weather';
+@use './blocks/header';
+@use './blocks/search';
+@use './blocks/dropdown';
+@use './blocks/main';
+@use './blocks/info';
+@use './blocks/body';
+@use './blocks/forecast';
+@use './blocks/overview';
+@use './blocks/footer';
+@use './blocks/precipitation';
+@use './blocks/sunset';

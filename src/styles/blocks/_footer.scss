@@ -1,0 +1,7 @@
+@use '../helpers' as *;
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    column-gap: rem(20);
+}

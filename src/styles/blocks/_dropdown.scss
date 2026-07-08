@@ -1,0 +1,16 @@
+@use '../helpers' as *;
+
+.dropdown{
+    &__menu{
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(10);
+        
+        &-link{
+            font-weight: 400;
+            font-size: rem(16);
+            line-height: 225%;
+            color: #fff;
+        }
+    }
+}

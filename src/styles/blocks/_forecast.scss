@@ -1,0 +1,64 @@
+@use '../helpers' as *;
+
+.forecast{
+    display: flex;
+    flex-direction: column;
+    row-gap: rem(49);
+    width: 100%;
+
+    &__tabs{
+        display: flex;
+        flex-direction: row;
+        column-gap: rem(26);
+        padding: rem(5) 0;
+        width: auto;
+    }
+
+    &__button{
+        font-weight: 600;
+        font-size: rem(24);
+        color: var(--color-section);
+
+        &.is-active{
+            color: var(--color-white);
+            text-decoration: underline;
+            text-decoration-skip-ink: none;
+            text-underline-offset: rem(5);
+            text-decoration-style: wavy;
+            text-decoration-thickness: rem(2);
+        }
+    }
+
+    &__menu{
+        display: flex;
+        flex-direction: row;
+        column-gap: rem(13);
+        row-gap: rem(13);
+        flex-wrap: wrap;
+
+        width: rem(844);
+
+        padding: rem(15) rem(6);
+
+        &-item{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            padding: 0 rem(18);
+
+        }
+    }
+    &__h3{
+        font-weight: 600;
+        font-size: rem(24);
+        text-align: center;
+    }
+    &__h4{
+        font-weight: 600;
+        font-size: rem(16);
+        text-align: center;
+    }
+    &__img{
+        width: rem(70);
+    }
+}

@@ -1,0 +1,35 @@
+@use 'helpers' as *;
+
+:root{
+    --color-white: #fff;
+    --color-dark:#191b1f;
+    --color-base:rgba(37, 34, 34, 0.65);
+
+    --color-good:#096;
+    --color-moderate:#f5cd2f;
+
+
+    --color-section:rgba(255, 255, 255, 0.1);
+
+    --gradient: linear-gradient(
+            133deg,
+            var(--color-section) 10%,
+            rgba(153, 153, 153, 0.1) 80%
+        );
+
+    --border: #{rem(1)} solid var(--color-section);
+    --border-item: #{rem(1)} solid rgba(0, 0, 0, 0.1);
+
+    --shadow: 2px 4px 5px 0 rgba(0, 0, 0, 0.25);
+
+    --font-family:'Plus Jakarta Sans', sans-serif;
+
+    --container-width: #{rem(1600)};
+    --container-padding-x: #{rem(16)};
+
+    --transition-duration: 0.2s;
+
+    @include laptop{
+        --container-width: #{rem(1280)};
+    }
+}

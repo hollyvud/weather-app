@@ -1,0 +1,21 @@
+@use '../helpers' as *;
+
+.weather{
+    display: flex;
+    flex-direction: row;
+    column-gap: rem(19);
+
+    padding: rem(15);
+
+    &__header{
+        background: var(--gradient);
+        border: var(--border);
+        border-radius: rem(28);
+    }
+    &__body{
+        background: var(--gradient);
+        border: var(--border);
+        border-radius: rem(28);
+        width: 100%;
+    }
+}

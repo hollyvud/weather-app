@@ -1,0 +1,36 @@
+@use '../helpers' as *;
+
+.info{
+    &__general{
+        &-item{
+            display: flex;
+            flex-direction: row;
+            column-gap: rem(10);
+        }
+    }
+    &__text{
+        font-weight: 500;
+        font-size: 17px;
+        line-height: 212%;
+    }
+
+    &__menu{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    &__item{
+        display: flex;
+        flex-direction: row;
+        column-gap: rem(8);
+    }
+
+    &__h3{
+        font-weight: 700;
+        font-size: rem(24);
+    }
+    &__subtitle{
+        font-weight: 400;
+        font-size: rem(16);
+    }
+}

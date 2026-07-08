@@ -1,0 +1,19 @@
+@use '../helpers' as *;
+
+.precipitation{
+    &__content{
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(15);
+    }
+
+    &__title{
+        font-weight: 500;
+        font-size: rem(17);
+        line-height: 212%;
+    }
+
+    &__body{
+        width: rem(514);
+    }
+}
