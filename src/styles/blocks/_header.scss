@@ -6,6 +6,16 @@
         flex-direction: column;
         row-gap: rem(49);
         align-items: center;
+
+        @include mobile {
+            row-gap: rem(29);
+        }
+    }
+
+    &__search{
+        width: 100%;
+        display: flex;
+        justify-content: center;
     }
 
     &__main{

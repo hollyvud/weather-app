@@ -2,6 +2,10 @@
 
 .container{
     padding: rem(40) rem(47);
+
+    @include mobile {
+        padding: rem(20) rem(8);
+    }
 }
 
 .icon{
@@ -13,10 +17,7 @@
         height: auto;
     }
 
-    &-big{
-        width: rem(316);
-        height: auto;
-    }
+    
 }
 
 .block{

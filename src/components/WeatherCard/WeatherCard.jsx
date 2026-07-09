@@ -14,14 +14,6 @@ function WeatherCard({city, weather}) {
         });
     }
 
-    
-
-
-
-    if (!city || !weather) {
-    return <h2>Выберите город</h2>;
-  }
-
   const image = getWeatherImage(
     weather.current.weather_code,
     weather.current.is_day,

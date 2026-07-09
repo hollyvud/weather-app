@@ -19,6 +19,19 @@ function App() {
   const [weather, setWeather] = useState(null);
   const [selectedCity, setSelectedCity] = useState(null);
 
+  if (!weather) {
+      return (
+      <>
+        <h2>Выберите город</h2>
+        <Search
+          setWeather={setWeather}
+          setSelectedCity={setSelectedCity}
+        />
+      </>
+      )
+      
+  }
+
 
   return (
     <main className='weather'>

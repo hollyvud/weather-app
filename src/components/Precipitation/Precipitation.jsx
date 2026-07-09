@@ -14,9 +14,7 @@ import {
 
 function Precipitation({weather}) {
 
-    if (!weather) {
-        return <h2>Выберите город</h2>;
-    }
+    const isMobile = window.innerWidth < 768;
 
     const data = weather.hourly.time.slice(0, 24).map((time, index) => ({
         time: formattedTime(time),

@@ -10,4 +10,11 @@
         flex-direction: row;
         justify-content: space-between;
     }
+    &__image{
+        width: 100%;
+
+        &-content{
+            object-fit: cover;
+        }
+    }
 }

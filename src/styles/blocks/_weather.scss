@@ -5,6 +5,11 @@
     flex-direction: row;
     column-gap: rem(19);
 
+    @include mobile {
+        flex-direction: column;
+        row-gap: rem(10);
+    }
+
     padding: rem(15);
 
     &__header{

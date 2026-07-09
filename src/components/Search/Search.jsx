@@ -31,7 +31,7 @@ useEffect(() => {
 
 async function loadCity() {
     try {
-      const city = await getCity(debouncedQuery);
+      const city = await getCity(debouncedQuery.toLowerCase());
       setCity(city.results ?? []);
       console.log(city.results);
     } catch (error) {

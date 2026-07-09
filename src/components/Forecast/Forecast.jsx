@@ -12,10 +12,6 @@ function Forecast({weather}) {
   const [todayActive, setTodayActive] = useState(false);
 
 
-  if (!weather) {
-    return <h2>Выберите город</h2>;
-  }
-
   function getDayOfWeek(dateString) {
     return new Date(dateString).toLocaleDateString("en-EN", {
      weekday: "short",

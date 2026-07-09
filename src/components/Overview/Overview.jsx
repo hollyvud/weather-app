@@ -9,9 +9,6 @@ import Air from '../../assets/images/air-pollution.png';
 
 function Overview({weather}) {
 
-    if (!weather) {
-        return <h2>Выберите город</h2>;
-    }
 
     const airIndex="нет";
     const uvIndex=Math.ceil(weather.daily.uv_index_max[0]);
