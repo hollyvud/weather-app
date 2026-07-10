@@ -34,9 +34,14 @@
         flex-direction: row;
         column-gap: rem(13);
         row-gap: rem(13);
-        flex-wrap: wrap;
 
         padding: rem(15) rem(6);
+        width: 100%;
+
+        overflow-x: auto;
+        overflow: auto;
+
+        -webkit-overflow-scrolling: touch;
 
         &-item{
             display: flex;
